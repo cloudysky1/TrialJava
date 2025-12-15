@@ -1,6 +1,10 @@
 class Code{
 	public void ml()
 	{
-		//code
+		///code
+	}
+	public void ml()
+	{
+		///code2
 	}
 }
