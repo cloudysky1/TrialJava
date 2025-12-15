@@ -3,4 +3,8 @@ class Code{
 	{
 		//code
 	}
+	public void ml()
+	{
+		//code2
+	}
 }
